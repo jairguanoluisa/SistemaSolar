@@ -1,7 +1,7 @@
 package ec.edu.espoch.sistemasolar;
 
 public class Planeta {
-    //atributos
+    //atributos declarados
     public String nombre;
     public int cantidadSatelites;
     public double masa;
@@ -12,6 +12,7 @@ public class Planeta {
 
     //metodos
     public void imprimirPlaneta() {
+        //imprime todos los atributos
         System.out.println("Nombre: " + nombre);
         System.out.println("Cantidad de satelites: " + cantidadSatelites);
         System.out.println("Masa: " + masa);

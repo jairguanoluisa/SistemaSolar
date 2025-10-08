@@ -12,7 +12,6 @@ public class SistemaSolar {
         planetaUno.distanciaAlSol = 149597870;
         planetaUno.tipoPlaneta = TipoPlaneta.TERRESTRE;
         
-        planetaUno.imprimirPlaneta();
         planetaUno.imprimirInformacionPlaneta();
         System.out.println("");
         
@@ -25,7 +24,6 @@ public class SistemaSolar {
         planetaDos.distanciaAlSol = 778500000;
         planetaDos.tipoPlaneta = TipoPlaneta.GASEOSO;
         
-        planetaDos.imprimirPlaneta();
         planetaDos.imprimirInformacionPlaneta();
         System.out.println("");
     }
